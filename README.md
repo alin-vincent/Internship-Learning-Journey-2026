@@ -1,264 +1,77 @@
-<p align="center">
-  <img src="Assets/Banner/internship-banner3.png" alt="Internship Banner">
-</p>
+# Web Development Internship Portfolio 🚀
 
-# Internship Learning Journey 2026
+Welcome to my internship repository! This project tracks my weekly progress, assignments, and milestones completed during my web development internship. Over the course of 8 weeks, I transitioned from core frontend concepts and raw SQL to building full-stack MVC applications using PHP and Laravel.
 
----
-
-## About
-
-This repository documents my 6-month Full Stack Development Internship journey.
-
-Throughout this internship, I am learning modern frontend and backend technologies while building practical applications, strengthening my programming skills, and documenting my progress through weekly reports, learning notes, and real-world projects.
+## 🛠️ Tech Stack & Tools
+* **Frontend:** HTML, CSS, JavaScript (Vanilla)
+* **Backend:** PHP (Core), Laravel Framework
+* **Database:** MySQL, Eloquent ORM
+* **Architecture:** MVC (Model-View-Controller)
 
 ---
 
-## Repository Structure
+## 📅 Weekly Task Tracker
 
-```text
-Internship-Learning-Journey-2026/
-│
-├── Assets/
-│   ├── Banner/
-│   └── Screenshots/
-│
-├── Learning-Notes/
-│   ├── HTML-CSS-JS/
-│   ├── MySQL-Database/
-│   ├── PHP/
-│   └── README.md
-│
-├── Projects/
-│   ├── Week-01/
-│   ├── Week-02/
-│   ├── Week-03/
-│   └── README.md
-│
-├── Weekly-Progress/
-│   ├── Week-01.md
-│   ├── Week-02.md
-│   ├── Week-03.md
-│   └── README.md
-│
-└── README.md
-```
+### Week 01: Core UI & Basic Operations
+* **Task 01:** Profile Card – *Designed a responsive profile component.*
+* **Task 02:** Student Registration Form – *Built the UI and validation for student data entry.*
+* **Task 03:** Student CRUD System – *Implemented basic Create, Read, Update, and Delete operations.*
+* **Task 04:** Student CRUD Enhancement – *Refined the CRUD system with better validation and UI feedback.*
 
----
+### Week 02: API & Data Display
+* **Task 05:** User Directory – *Developed a searchable and filterable directory of users.*
+* **Task 06:** Weather Dashboard – *Integrated weather data to display current conditions.*
 
-# Quick Navigation
+### Week 03: Database Fundamentals
+* **Task 08:** SQL Database Basics – *Designed schemas and set up database tables.*
+* **Task 09:** SQL Database Operations – *Wrote core insert, select, update, and delete queries.*
+* **Task 10:** SQL JOIN Operations – *Combined data from multiple tables using inner and outer joins.*
 
-## Repository Sections
+### Week 04: Full-Stack PHP Applications
+* **Task 11 & 12:** Student Management System – *Built a complete backend using core PHP and MySQL CRUD.*
+* **Task 13:** Library Book Issue System – *Engineered a system to track book availability and assignments.*
 
-- 📂 [Projects](./Projects)
-- 📂 [Weekly Progress](./Weekly-Progress)
-- 📂 [Learning Notes](./Learning-Notes)
-- 📂 [Screenshots](./Assets/Screenshots)
+### Week 05: Introduction to Laravel & MVC
+* **Task 14:** Library Book Issue System Enhancement – *Added advanced features and optimizations.*
+* **Task 15:** Laravel Basics – *Explored Laravel routing, controllers, and MVC architecture.*
+* **Task 16:** Profile Page – *Built a dynamic profile page using Laravel Blade templates.*
+
+### Week 06: Advanced Laravel & Eloquent
+* **Task 17:** Database Connection & Eloquent ORM – *Configured Laravel database environments and wrote ORM queries.*
+* **Task 18:** Student Registration & CRUD (Laravel) – *Rebuilt the week 1/4 student systems utilizing Laravel's Eloquent and routing.*
+
+### Week 07: Complex System Engineering
+* **Task 19:** Student Course & Fee Management System – *Developed relational data structures to link students, courses, and payments.*
+* **Task 20:** Student Course & Fee Management System Enhancement – *Polished system logic and reporting capabilities.*
+
+### Week 08: Capstone Application
+* **Task 21:** Hospital Appointment Management System – *Designed a comprehensive booking system handling patients, doctors, and time slots.*
 
 ---
 
-# Weekly Progress
+## 🚀 How to Run the Projects Locally
 
-- 📘 [Week 01 Progress Report](./Weekly-Progress/Week-01.md)
-- 📘 [Week 02 Progress Report](./Weekly-Progress/Week-02.md)
-- 📘 [Week 03 Progress Report](./Weekly-Progress/Week-03.md)
+Since this repository contains both raw PHP and Laravel projects, follow the instructions below depending on the specific task.
 
----
+### Prerequisites
+* [XAMPP](https://www.apachefriends.org/) or equivalent for running Apache and MySQL.
+* [Composer](https://getcomposer.org/) (Required for Week 05 onwards).
 
-# Projects
+### For Core PHP Projects (Weeks 1-4)
+1. Clone the repository to your local machine.
+2. Move the project folder into your `htdocs` directory (if using XAMPP).
+3. Start the **Apache** and **MySQL** services.
+4. Import the provided `.sql` database file (usually found in the root of the task folder) via phpMyAdmin.
+5. Navigate to `http://localhost/your-repo-name/task-folder` in your browser.
 
-## Week 01
-
-- Task 01 – Profile Card
-- Task 02 – Student Registration Form
-- Task 03 – Student CRUD System
-- Task 04 – Student CRUD Enhancement
-- Task 05 – User Directory
-- Task 06 – Weather Dashboard
-
----
-
-## Week 02
-
-- Task 08 – SQL Database Basics
-- Task 09 – SQL Database Operations
-- Task 10 – SQL JOIN Operations
+### For Laravel Projects (Weeks 5-8)
+1. Navigate into the specific Laravel task directory via your terminal.
+2. Run `composer install` to install dependencies.
+3. Copy the `.env.example` file and rename it to `.env`. Update your database credentials inside this file.
+4. Run `php artisan key:generate` to generate the application key.
+5. Run `php artisan migrate` to set up the database tables.
+6. Start the local development server using `php artisan serve`.
+7. Access the application at `http://127.0.0.1:8000`.
 
 ---
-
-## Week 03
-
-- Task 11 & 12 – Student Management System (PHP + MySQL CRUD)
-- Task 13 – Library Book Issue System
-- Task 14 – Library Book Issue System Enhancement
-
----
-
-# Learning Notes
-
-- 📖 HTML, CSS & JavaScript
-- 📖 MySQL Database
-- 📖 PHP Fundamentals
-
----
-
-# Technologies Covered
-
-## Frontend
-
-- HTML5
-- CSS3
-- JavaScript (ES6)
-
----
-
-## Backend
-
-- PHP
-- MySQL
-- XAMPP
-- phpMyAdmin
-- MySQL front
-
----
-
-## Currently Learning
-
-- Laravel 12
-- MVC Architecture
-- Routing
-- Controllers
-- Blade Templating
-- Artisan CLI
-
----
-
-## Upcoming Technologies
-
-- Angular 20
-- TypeScript
-- Tailwind CSS
-- Angular Signals
-- RxJS
-- REST API Development
-- Laravel Sanctum
-- Stancl Tenancy
-- Laratrust
-
----
-
-# Learning Roadmap
-
-| Month | Focus Area |
-|---------|------------|
-| Month 1 | HTML, CSS, JavaScript, SQL, PHP & MySQL |
-| Month 2 | Laravel Fundamentals |
-| Month 3 | Angular Development |
-| Month 4 | REST API Development |
-| Month 5 | Authentication & Authorization |
-| Month 6 | Full Stack Project Development |
-
----
-
-# Internship Progress
-
-| Week | Status | Topics Covered |
-|------|---------|----------------|
-| Week 01 | ✅ Completed | HTML, CSS, JavaScript, CRUD Operations, Local Storage, REST APIs |
-| Week 02 | ✅ Completed | DBMS, RDBMS, SQL, MySQL, SQL Queries, JOIN Operations, PHP Fundamentals |
-| Week 03 | ✅ Completed | PHP, MySQL, CRUD Applications, SQL JOIN, Student Management System, Library Book Issue System |
-| Week 04 | 🔄 In Progress | Laravel Framework Basics |
-
----
-
-# Skills Gained
-
-## Frontend Development
-
-- HTML5
-- CSS3
-- JavaScript
-- Responsive Web Design
-- DOM Manipulation
-- Form Validation
-- Local Storage
-- REST API Integration
-
----
-
-## Database
-
-- DBMS & RDBMS
-- SQL
-- MySQL
-- Database Design
-- CRUD Operations
-- Primary Keys
-- Foreign Keys
-- SQL JOIN Operations
-- Aggregate Functions
-
----
-
-## Backend Development
-
-- PHP Syntax & Fundamentals
-- Form Handling
-- GET & POST Methods
-- PHP & MySQL Integration
-- CRUD Operations
-- Dynamic Web Applications
-- Relational Database Management
-
----
-
-## Currently Exploring
-
-- Laravel Framework
-- MVC Architecture
-- Routing
-- Controllers
-- Blade Templates
-- Artisan CLI
-
----
-
-# Repository Highlights
-
-✔ Weekly learning reports
-
-✔ Practical internship projects
-
-✔ Learning notes by technology
-
-✔ Database export files
-
-✔ Project screenshots
-
-✔ Well-structured folder organization
-
-✔ Beginner-friendly documentation
-
----
-
-# Goals
-
-- Strengthen frontend development skills.
-- Master PHP and MySQL for backend development.
-- Learn Laravel framework for modern web applications.
-- Build scalable Full Stack projects.
-- Learn REST API development.
-- Gain industry-level development experience.
-- Become a confident Full Stack Developer.
-
----
-
-# Connect With Me
-
-### LinkedIn
-
-https://www.linkedin.com/in/jeesonjustin
-
-### GitHub
-
-https://github.com/jeesonjustin
+*Documenting my journey from basic scripting to building scalable MVC web applications.*
