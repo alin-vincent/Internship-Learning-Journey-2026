@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Basic Profile Card</title>
+    
+    <style>
+        
+        body {
+            background-color: #333333; 
+            font-family: sans-serif;
+            margin: 0; /* Removes default white space around the edges */
+            
+            /* --- THE MAGIC CENTERING TRICK (FLEXBOX) --- */
+            display: flex;
+            justify-content: center; /* Centers the card horizontally (left to right) */
+            align-items: center;     
+            min-height: 100vh;       
+        }
+        
+        
+        .theme-btn {
+            position: absolute; /* Takes the button out of the normal center alignment */
+            top: 20px;          /* Pins it 20 pixels from the top */
+            right: 20px;         /* Pins it 20 pixels from the left */
+            
+            background-color: #7dd3f7;
+            color: black;
+            padding: 10px 15px;
+            border-radius: 10px;
+            cursor: pointer;
+            border: none;
+            font-weight: bold;
+        }
+
+        /* card design */
+
+        .card {
+            background-color: #115e59; 
+            color: white;
+            width: 350px;
+            padding: 25px;
+            border-color: #040505;
+            border-radius: 15px; 
+            text-align: center; 
+        }
+
+        /* --- 4. THE IMAGE --- */
+        .profile-pic {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%; 
+        }
+
+        
+        .details {
+            text-align: left; 
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .details b {
+            color: #040505;
+        }
+
+        /* --- 6. ACTION BUTTONS STYLING --- */
+        .action-btn {
+            background-color: #7dd3f7;
+            color: black;
+            padding: 10px 15px;
+            margin: 5px;
+            border-radius: 10px;
+            cursor: pointer;
+            border: none;
+            font-weight: bold;
+        }
+
+        /* --- 7. LIGHT MODE RULES --- */
+        body.light { background-color: white; color: black; }
+        body.light .card { background-color: #f0f0f0; color: black; }
+
+        p{
+            align-items: left;  
+        }
+    </style>
+</head>
+<body>
+
+    <button class="theme-btn" onclick="toggleLightMode()">Dark / Light Mode</button>
+
+    <div class="card" id="profileCard">
+        
+        <img src="alin.png" alt="Avatar" class="profile-pic">
+        
+        <h2>Alin Vincent</h2>
+        <p>Master of Computer Applications</p>
+        
+        <div class="details">
+            <b>Qualification:   </b>  MCA <br><br>
+            <b>Hobbies:</b>    Football, Chess, Anime <br><br>
+            <b>Favorite Technology:</b>   Artificial Intelligence
+        </div>
+
+        <p>Current Date and Time</p><p id="datetime"></p>
+        
+
+        <button class="action-btn" onclick="showWelcome()">Welcome</button>
+        <button class="action-btn" onclick="changeColor()">Change Color</button>
+        
+        <p id="welcome-msg"></p>
+        
+    </div>
+
+    <script>
+        
+        function showWelcome() {
+            document.getElementById("welcome-msg").innerText = "Welcome to my profile!";
+        }
+
+        function changeColor() {
+            // Using the "Modern Tech" palette we discussed earlier!
+            const colors = ["#305d69", "#1e293b", "#0f172a", "#115e59", "#312e81"];
+            
+            const randomNumber = Math.floor(Math.random() * colors.length);
+            const chosenColor = colors[randomNumber];
+            
+            document.getElementById("profileCard").style.backgroundColor = chosenColor;
+            
+            document.body.classList.remove("light");
+        }
+
+        function toggleLightMode() {
+            document.body.classList.toggle("light");
+        }
+
+function updateClock() {
+    const now = new Date();
+
+    // 1. Explicitly tell the browser exactly how to format each piece
+    const options = { 
+        day: '2-digit', 
+        month: '2-digit', 
+        year: 'numeric',
+        hour: 'numeric',
+        minute: '2-digit',
+        second: '2-digit',
+        hour12: true 
+    };
+
+    // 2. Pass those options into toLocaleString, THEN swap the slashes
+    const formattedDateTime = now.toLocaleString('en-IN', options).replaceAll('/', '-');
+
+    document.getElementById("datetime").innerText = formattedDateTime;
+} updateClock();
+        setInterval(updateClock, 1000);
+
+    </script>
+</body>
+</html>
